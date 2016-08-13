@@ -2,7 +2,7 @@ Welcome to the Chiara Bautista Project wiki!
 
 # Brief Project Description:
 
-<TBD>
+UNDER CONSTRUCTION
 
 # Project Screenshots:
 Here, are some screenshots from Chiara Bautista web app:
