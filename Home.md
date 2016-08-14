@@ -1,11 +1,11 @@
 # Welcome to the Chiara Bautista Project wiki!
 
-### Brief Project Description:
+### Project Description:
 UNDER CONSTRUCTION
 
 ***
 
-### Project Screenshots:
+### Screenshots:
 Here, are some screenshots from Chiara Bautista web app:
 
 ![chiarabautista1](https://cloud.githubusercontent.com/assets/16939008/17646234/9e8825c6-618f-11e6-8e19-9232ef328758.jpg)
