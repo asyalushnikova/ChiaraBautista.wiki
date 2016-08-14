@@ -7,7 +7,7 @@ UNDER CONSTRUCTION
 
 ### ![remy_ico](https://cloud.githubusercontent.com/assets/16939008/17646598/049ffe38-619f-11e6-9e20-c8905d8daffc.jpg)  Tools Used:
 1. NetBeans 8.1 IDE
-2. jQuery 1.12.0: https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js
+2. [jQuery 1.12.0](https://jquery.com/)
 3. HTML5
 4. Google Chrome browser
 
