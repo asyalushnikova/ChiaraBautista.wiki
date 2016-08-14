@@ -5,6 +5,13 @@ UNDER CONSTRUCTION
 
 ***
 
+### ![remy_ico](https://cloud.githubusercontent.com/assets/16939008/17646598/049ffe38-619f-11e6-9e20-c8905d8daffc.jpg)  Tools Used:
+1. NetBeans 8.1 IDE
+2. jQuery 1.12.0: https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js
+3. HTML5
+
+***
+
 ### ![remy_ico](https://cloud.githubusercontent.com/assets/16939008/17646598/049ffe38-619f-11e6-9e20-c8905d8daffc.jpg)  Screenshots:
 Here, are some screenshots from Chiara Bautista web app:
 
@@ -18,10 +25,3 @@ Here, are some screenshots from Chiara Bautista web app:
 ![chiarabautista8](https://cloud.githubusercontent.com/assets/16939008/17646244/b9afd772-618f-11e6-8b7a-f3791f302a58.jpg)
 ![chiarabautista9](https://cloud.githubusercontent.com/assets/16939008/17646245/b9afecd0-618f-11e6-9bac-e5eb302fbee3.jpg)
 ![chiarabautista10](https://cloud.githubusercontent.com/assets/16939008/17646246/b9b568c2-618f-11e6-8ec7-1a405fe77a9f.jpg)
-
-***
-
-### ![remy_ico](https://cloud.githubusercontent.com/assets/16939008/17646598/049ffe38-619f-11e6-9e20-c8905d8daffc.jpg)  Tools Used:
-1. NetBeans 8.1 IDE
-2. jQuery 1.12.0: https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js
-3. HTML5
