@@ -1,11 +1,11 @@
 # Welcome to the Chiara Bautista Project wiki!
 
-### Project Description:
+### * Project Description:
 UNDER CONSTRUCTION
 
 ***
 
-### Screenshots:
+### * Screenshots:
 Here, are some screenshots from Chiara Bautista web app:
 
 ![chiarabautista1](https://cloud.githubusercontent.com/assets/16939008/17646234/9e8825c6-618f-11e6-8e19-9232ef328758.jpg)
@@ -21,7 +21,7 @@ Here, are some screenshots from Chiara Bautista web app:
 
 ***
 
-### Tools Used:
+### * Tools Used:
 1. NetBeans 8.1 IDE
 2. jQuery 1.12.0: https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js
 3. HTML5
